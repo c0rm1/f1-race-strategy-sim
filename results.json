@@ -1,0 +1,137 @@
+{
+ "clean_laps": 63440,
+ "races": 69,
+ "lap_model_mae_s": {
+  "race_median": 1.1047799776910205,
+  "gbm": 0.6402189448529945,
+  "rf": 0.6347297623740475,
+  "stint_total_error_s_median": 3.7725113324848962,
+  "within_driver_tyre": 0.6825566645053902,
+  "within_driver_pred_gbm": 0.5264544680792813,
+  "within_driver_median_only": 0.7575549358616841
+ },
+ "test_races": [
+  "2026 Mexico City",
+  "2026 Interlagos",
+  "2026 Las Vegas",
+  "2026 Lusail"
+ ],
+ "tyre_model_params": {
+  "medium_vs_soft_s": 0.017,
+  "hard_vs_soft_s": 0.407,
+  "wear_soft_s_per_lap": 0.146,
+  "wear_medium_s_per_lap": 0.089,
+  "wear_hard_s_per_lap": 0.059,
+  "wear_squared_per_100": -0.029,
+  "full_tank_s": 3.148
+ },
+ "target": {
+  "race": "2025 Yas Marina Circuit",
+  "laps": 58,
+  "pit_loss_s": 23.38,
+  "pit_loss_from_stops": 52,
+  "neutralised_lap_rate": 0.043,
+  "drivers": [
+   {
+    "pos": 1,
+    "driver": "VER",
+    "team": "Red Bull Racing",
+    "actual": "M-H @ 23",
+    "best": "M-H @ 25",
+    "gain_s": 0.41,
+    "actual_rank": 9,
+    "of": 5826
+   },
+   {
+    "pos": 2,
+    "driver": "PIA",
+    "team": "McLaren",
+    "actual": "H-M @ 41",
+    "best": "M-H @ 25",
+    "gain_s": 3.46,
+    "actual_rank": 32,
+    "of": 5826
+   },
+   {
+    "pos": 3,
+    "driver": "NOR",
+    "team": "McLaren",
+    "actual": "M-H-H @ 16/40",
+    "best": "M-H @ 25",
+    "gain_s": 6.51,
+    "actual_rank": 126,
+    "of": 5826
+   },
+   {
+    "pos": 4,
+    "driver": "LEC",
+    "team": "Ferrari",
+    "actual": "M-H-M @ 16/39",
+    "best": "M-H @ 25",
+    "gain_s": 4.61,
+    "actual_rank": 40,
+    "of": 5827
+   },
+   {
+    "pos": 5,
+    "driver": "RUS",
+    "team": "Mercedes",
+    "actual": "M-H @ 14",
+    "best": "M-H @ 25",
+    "gain_s": 6.6,
+    "actual_rank": 139,
+    "of": 5826
+   },
+   {
+    "pos": 6,
+    "driver": "ALO",
+    "team": "Aston Martin",
+    "actual": "M-H @ 16",
+    "best": "M-H @ 25",
+    "gain_s": 4.14,
+    "actual_rank": 34,
+    "of": 5826
+   },
+   {
+    "pos": 7,
+    "driver": "OCO",
+    "team": "Haas F1 Team",
+    "actual": "M-H @ 19",
+    "best": "M-H @ 25",
+    "gain_s": 2.06,
+    "actual_rank": 24,
+    "of": 5826
+   },
+   {
+    "pos": 8,
+    "driver": "HAM",
+    "team": "Ferrari",
+    "actual": "S-H-M @ 8/31",
+    "best": "M-H @ 25",
+    "gain_s": 13.87,
+    "actual_rank": 1173,
+    "of": 5827
+   },
+   {
+    "pos": 9,
+    "driver": "HUL",
+    "team": "Kick Sauber",
+    "actual": "S-H-M @ 7/42",
+    "best": "M-H @ 25",
+    "gain_s": 15.13,
+    "actual_rank": 1460,
+    "of": 5827
+   },
+   {
+    "pos": 10,
+    "driver": "STR",
+    "team": "Aston Martin",
+    "actual": "H-M @ 42",
+    "best": "M-H @ 25",
+    "gain_s": 4.44,
+    "actual_rank": 36,
+    "of": 5826
+   }
+  ]
+ }
+}
