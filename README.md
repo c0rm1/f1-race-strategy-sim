@@ -108,6 +108,18 @@ pytest -q
 - **The race is used to fit itself.** Each driver's pace level and the tyre model include the race being replayed.
   That is fair for a post-race review, but a pre-race tool would use practice long runs.
 
+## What's next
+
+In order. The first two matter most, because they decide how far the headline result can be trusted.
+
+- [ ] **Test it on races it hasn't seen.** The tyre model and driver pace include the race being replayed, which flatters the 2025 Abu Dhabi result. *Done when* it's trained on earlier races only and scored on at least five later ones, with the misses shown.
+- [ ] **Add traffic and track position.** Cars are simulated in clean air, so the undercut doesn't exist here. OpenF1's `intervals` has the gaps. *Done when* a driver who pits into traffic loses time, and the size of the loss is checked against real laps.
+- [ ] **Limit each driver to the tyres they had.** Every stint starts on new tyres today. *Done when* plans that need a set the driver didn't have are ruled out.
+- [ ] **Use a better safety-car model.** It's a fixed four laps at a constant rate. *Done when* length and timing are drawn from past races at that circuit.
+- [ ] **Speed up the search.** *Done when* the README has before and after timings for the full set of plans, and the results haven't changed.
+- [ ] **Run the tests on every push** with GitHub Actions, using a small sample race so it doesn't need the 25-minute download.
+- [ ] Add a licence.
+
 ## Exam corner (COMP47490)
 
 Fixed effects are one-hot encoding with a purpose. Demeaning each driver's race removes everything constant about that
